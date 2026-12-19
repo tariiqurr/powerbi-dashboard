@@ -51,20 +51,13 @@ This dashboard translates massive raw operational data streams into actionable e
 ### Steps to Run Locally
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/PowerBI-Dashboard.git
+   git clone https://github.com/tariiqurr/PowerBI-Dashboard.git
    cd "PowerBI Dashboard"
    ```
 2. **Open the Dashboard**:
    - Double-click `apple-powerbi-dashboard.pbix` to launch the interactive report directly in Power BI Desktop.
 3. **Explore the Data**:
    - Open `apple-synthetic-data.xlsx` to review the underlying 50k records and data dictionaries.
-
----
-
-## 📈 Dashboard Highlights & DAX Measures
-- **Time Intelligence**: `[YoY Revenue Growth]`, `[Trailing 12 Months (TTM) Sales]`, `[Quarter-to-Date (QTD) Performance]`
-- **Customer Analytics**: `[Customer Lifetime Value (LTV)]`, `[Churn Prediction Rate]`, `[Repeat Purchase Frequency]`
-- **Dynamic Formatting**: Currency selectors and conditional alert formatting on KPI cards.
 
 ---
 
